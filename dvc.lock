@@ -1,0 +1,62 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 3931e6b82c0ec142538859c38d3b07c8
+      size: 1178
+    outs:
+    - path: download/Table_B.csv
+      hash: md5
+      md5: 65377f7d18748ca1f121645a46889372
+      size: 1010342
+    - path: download/Table_C.csv
+      hash: md5
+      md5: 73b21756f987d2e049b32e85ad4d2e1d
+      size: 996602
+    - path: download/Table_D.csv
+      hash: md5
+      md5: 61a7870623231be150904489b714d43b
+      size: 498397
+    - path: download/Table_E.csv
+      hash: md5
+      md5: c4f52ac726cbaaf585f3fd537ffadb4c
+      size: 504556
+    - path: download/Table_F.csv
+      hash: md5
+      md5: 984f95246ea8c79871431d6a52b9e327
+      size: 502781
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/Table_B.csv
+      hash: md5
+      md5: 65377f7d18748ca1f121645a46889372
+      size: 1010342
+    - path: download/Table_C.csv
+      hash: md5
+      md5: 73b21756f987d2e049b32e85ad4d2e1d
+      size: 996602
+    - path: download/Table_D.csv
+      hash: md5
+      md5: 61a7870623231be150904489b714d43b
+      size: 498397
+    - path: download/Table_E.csv
+      hash: md5
+      md5: c4f52ac726cbaaf585f3fd537ffadb4c
+      size: 504556
+    - path: download/Table_F.csv
+      hash: md5
+      md5: 984f95246ea8c79871431d6a52b9e327
+      size: 502781
+    - path: stages/02_build.py
+      hash: md5
+      md5: 9c416c8f90755042367560bfb2124621
+      size: 2588
+    outs:
+    - path: brick/moa_aquatic_toxicity.parquet
+      hash: md5
+      md5: b122482e07e660a1fd0b9bae1351a15f
+      size: 886952

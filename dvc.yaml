@@ -1,0 +1,22 @@
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+      - stages/01_download.py
+    outs:
+      - download/Table_B.csv
+      - download/Table_C.csv
+      - download/Table_D.csv
+      - download/Table_E.csv
+      - download/Table_F.csv
+  build:
+    cmd: python stages/02_build.py
+    deps:
+      - stages/02_build.py
+      - download/Table_B.csv
+      - download/Table_C.csv
+      - download/Table_D.csv
+      - download/Table_E.csv
+      - download/Table_F.csv
+    outs:
+      - brick/moa_aquatic_toxicity.parquet

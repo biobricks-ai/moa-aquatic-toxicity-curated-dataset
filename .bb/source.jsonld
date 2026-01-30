@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "Curated mode-of-action and effect concentration data for aquatic monitoring",
+  "url": "https://zenodo.org/records/10071824",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Kutsarova, S., et al. (2023). Curated mode-of-action and effect concentration data for aquatic monitoring [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10071824"
+}

@@ -1,0 +1,69 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "columns": [
+    {
+      "name": "id",
+      "description": "Unique identifier for the chemical/record",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchikey",
+      "@type": "cheminf:CHEMINF_000059",
+      "description": "InChIKey",
+      "dataType": "string"
+    },
+    {
+      "name": "cas_rn",
+      "@type": "cheminf:CHEMINF_000446",
+      "description": "CAS Registry Number",
+      "dataType": "string"
+    },
+    {
+      "name": "moa_broad",
+      "description": "Broad categorization of mode of action",
+      "dataType": "string"
+    },
+    {
+      "name": "moa_specific",
+      "description": "Specific categorization of mode of action",
+      "dataType": "string"
+    },
+    {
+      "name": "use_group",
+      "description": "Chemical use group (e.g., herbicide, industrial)",
+      "dataType": "string"
+    },
+    {
+      "name": "algae_acute_ec50_irfmn_recalculated",
+      "@type": "obo:OBI_0001924",
+      "description": "Acute EC50 for Algae (recalculated)",
+      "unitCode": "mg/L",
+      "measurementTechnique": "Aquatic Toxicity Assay"
+    },
+    {
+      "name": "daphnia_magna_acute_ec50_irfmn_recalculated",
+      "@type": "obo:OBI_0001924",
+      "description": "Acute EC50 for Daphnia magna (recalculated)",
+      "unitCode": "mg/L",
+      "measurementTechnique": "Aquatic Toxicity Assay"
+    },
+    {
+      "name": "fish_acute_lc50_irfmn_recalculated",
+      "@type": "obo:OBI_0001927",
+      "description": "Acute LC50 for Fish (recalculated)",
+      "unitCode": "mg/L",
+      "measurementTechnique": "Aquatic Toxicity Assay"
+    }
+  ]
+}

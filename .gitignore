@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+download/
+brick/
+.dvc/
+.DS_Store
+*.parquet
